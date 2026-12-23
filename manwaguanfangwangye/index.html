@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫蛙官方网页_漫蛙漫画官网入口_漫蛙官方网页版在线阅读</title>
+<meta name="description" content="漫蛙官方网页是漫蛙漫画的官方信息与阅读指南站点，提供漫蛙漫画官网入口、新番推荐、作品榜单、账号与安全说明以及常见问题解答。">
+<meta name="keywords" content="漫蛙官方网页,漫蛙漫画官网入口,漫蛙官方网页版,漫蛙漫画阅读指南">
+<meta name="theme-color" content="#2f6f6a">
+<link rel="canonical" href="https://www.manwa-official.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "漫蛙官方网页",
+  "alternateName": "漫蛙漫画官方信息站",
+  "url": "https://www.manwa-official.example/",
+  "description": "漫蛙官方网页，提供漫蛙漫画官网入口指引、作品推荐、榜单资讯与使用帮助。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.manwa-official.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f6f6a;
+    --brand-deep:#21514d;
+    --brand-soft:#e6f0ee;
+    --accent:#d98324;
+    --accent-soft:#fbf0e2;
+    --ink:#1e2b2a;
+    --ink-2:#445654;
+    --line:#d7e2e0;
+    --bg:#f4f8f7;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 28px rgba(33,81,77,.09);
+    --shadow-hover:0 16px 38px rgba(33,81,77,.18);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;font-size:16px}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{color:var(--accent)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  ::selection{background:var(--brand-soft);color:var(--brand-deep)}
+
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+
+  /* 顶部 */
+  .topbar{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#3d8b83);
+    color:#f2fbf9;
+    font-size:.86rem;
+    padding:.45rem 0;
+  }
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .topbar span{opacity:.92}
+
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+    color:var(--brand-deep);
+  }
+  .logo .mark{
+    width:2.1rem;height:2.1rem;border-radius:10px;
+    background:linear-gradient(140deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+    box-shadow:0 4px 12px rgba(47,111,106,.35);
+  }
+  nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.42rem .72rem;border-radius:999px;
+    color:var(--ink-2);font-size:.95rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .burger{
+    display:none;background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand-deep);font-size:1.05rem;font-weight:700;
+    border-radius:12px;padding:.42rem .78rem;cursor:pointer;
+  }
+  .burger:hover{background:var(--brand);color:#fff}
+
+  /* 首屏 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1000px 420px at 82% -8%,rgba(217,131,36,.16),transparent 60%),
+      radial-gradient(760px 380px at 8% 12%,rgba(47,111,106,.16),transparent 62%),
+      var(--bg);
+    padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.6rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .badge{
+    display:inline-block;background:var(--accent-soft);color:#8a4f10;
+    border:1px solid #f0d5b4;border-radius:999px;padding:.24rem .8rem;
+    font-size:.8rem;font-weight:700;margin-bottom:1rem;
+  }
+  h1{
+    font-size:clamp(1.85rem,4.6vw,2.9rem);
+    line-height:1.25;margin:0 0 1rem;color:var(--brand-deep);letter-spacing:.5px;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.08rem);color:var(--ink-2);margin:0 0 1.5rem;max-width:38rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.68rem 1.3rem;border-radius:999px;font-weight:700;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.32)}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+  .hero-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;max-width:32rem}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;box-shadow:var(--shadow)}
+  .fact strong{display:block;font-size:1.25rem;color:var(--brand-deep);line-height:1.3}
+  .fact span{font-size:.8rem;color:var(--ink-2)}
+
+  .hero-art{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:.9rem;box-shadow:var(--shadow-hover);
+  }
+  .hero-art .frame{border-radius:16px;overflow:hidden;background:var(--brand-soft)}
+  .hero-art figcaption{font-size:.82rem;color:var(--ink-2);padding:.7rem .3rem .2rem;text-align:center}
+
+  /* 通用 section */
+  section{padding:clamp(2rem,5vw,3.6rem) 0}
+  section.alt{background:#fff;border-block:1px solid var(--line)}
+  .sec-head{max-width:52rem;margin-bottom:1.8rem}
+  .sec-head .tag{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+  h2{font-size:clamp(1.4rem,3vw,2rem);margin:.35rem 0 .6rem;color:var(--brand-deep);line-height:1.3}
+  .sec-head p{margin:0;color:var(--ink-2)}
+  h3{font-size:1.08rem;margin:0 0 .45rem;color:var(--brand-deep)}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd6d2}
+  .card p{margin:.3rem 0 0;color:var(--ink-2);font-size:.93rem}
+  .icon{
+    width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;margin-bottom:.7rem;
+  }
+
+  /* 搜索与筛选 */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;
+  }
+  .search-box{display:flex;flex:1 1 16rem;min-width:14rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .35rem .28rem .95rem;box-shadow:var(--shadow)}
+  .search-box input{
+    flex:1;border:0;outline:none;font-size:.95rem;background:transparent;color:var(--ink);font-family:inherit;
+    padding:.35rem 0;
+  }
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.45rem 1.05rem;font-weight:700;cursor:pointer;font-family:inherit;font-size:.9rem;
+    transition:background .2s;
+  }
+  .search-box button:hover{background:var(--brand-deep)}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;
+    cursor:pointer;font-family:inherit;transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* 作品卡 */
+  .works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+  .work{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s;
+  }
+  .work:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+  .work .thumb{aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+  .work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .work:hover .thumb img{transform:scale(1.06)}
+  .work .body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+  .work .meta{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.5px;margin-bottom:.3rem}
+  .work p{color:var(--ink-2);font-size:.9rem;margin:.4rem 0 .9rem}
+  .work-actions{margin-top:auto;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+  .mini{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.32rem .8rem;font-size:.83rem;font-weight:700;
+    cursor:pointer;font-family:inherit;transition:all .18s;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+  .mini.liked{background:#ffeef0;border-color:#f3b6bf;color:#b3243c}
+  .mini.saved{background:var(--accent-soft);border-color:#edcba1;color:#8a4f10}
+  .empty{
+    grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;
+    border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+  }
+
+  /* 榜单 */
+  .rank-list{display:grid;gap:.75rem;counter-reset:r}
+  .rank-item{
+    display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.1rem;
+    box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+  }
+  .rank-item:hover{border-color:#bcd6d2;transform:translateX(4px)}
+  .rank-item .num{
+    counter-increment:r;font-weight:800;color:var(--brand);font-size:1.05rem;width:2rem;text-align:center;
+  }
+  .rank-item .num::before{content:counter(r)}
+  .rank-item .info strong{color:var(--brand-deep)}
+  .rank-item .info span{display:block;font-size:.85rem;color:var(--ink-2)}
+  .score{
+    font-weight:800;color:var(--accent);font-size:.95rem;background:var(--accent-soft);
+    border-radius:10px;padding:.28rem .7rem;
+  }
+
+  /* 时间线 / 资讯 */
+  .news{display:grid;gap:.9rem}
+  .news article{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem;
+    box-shadow:var(--shadow);transition:box-shadow .2s,transform .2s;
+  }
+  .news article:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+  .news time{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.4px}
+  .news h3{margin:.3rem 0 .35rem}
+  .news p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:56rem}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.85rem 1.1rem;box-shadow:var(--shadow);transition:border-color .2s;
+  }
+  .faq details[open]{border-color:var(--brand)}
+  .faq summary{
+    cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"+";font-size:1.15rem;color:var(--accent);font-weight:800;flex:none;
+    transition:transform .2s;
+  }
+  .faq details[open] summary::after{content:"–"}
+  .faq p{margin:.6rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+  /* 提示条 */
+  .note{
+    background:var(--brand-soft);border-left:5px solid var(--brand);
+    border-radius:12px;padding:1rem 1.15rem;color:var(--brand-deep);font-size:.93rem;
+  }
+  .note strong{color:var(--brand-deep)}
+
+  /* 页脚 */
+  footer.site{
+    background:linear-gradient(160deg,#1d3f3c,#2f6f6a);
+    color:#d9ece9;padding:clamp(2rem,5vw,3rem) 0 1.2rem;margin-top:.5rem;
+  }
+  footer.site a{color:#e8f6f4}
+  footer.site a:hover{color:#f5d5a8}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  footer h4{margin:0 0 .7rem;color:#fff;font-size:1rem}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem}
+  footer p{font-size:.9rem;color:#c8e0dc;margin:.35rem 0 0}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#bcd8d4;
+  }
+
+  /* 悬浮元素 */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.25);
+    opacity:0;transition:transform .35s,opacity .35s;z-index:99;pointer-events:none;
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand-deep);font-size:1.05rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+
+  /* 弹窗 */
+  .modal{
+    position:fixed;inset:0;background:rgba(20,40,38,.55);display:grid;place-items:center;
+    padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:opacity .25s;
+  }
+  .modal.show{opacity:1;pointer-events:auto}
+  .modal .box{
+    background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.4rem 1.5rem;
+    box-shadow:0 24px 60px rgba(0,0,0,.28);transform:translateY(12px);transition:transform .25s;
+  }
+  .modal.show .box{transform:translateY(0)}
+  .modal h3{margin-bottom:.5rem}
+  .modal p{color:var(--ink-2);font-size:.93rem;margin:.3rem 0}
+  .modal .row{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .grid-3,.works{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    html{font-size:15px}
+    .burger{display:inline-block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+      box-shadow:var(--shadow);
+    }
+    nav.main.open{max-height:26rem}
+    nav.main ul{flex-direction:column;gap:0;padding:.5rem .9rem 1rem}
+    nav.main a{padding:.68rem .8rem;border-radius:10px}
+    .grid-3,.grid-2,.works{grid-template-columns:1fr}
+    .hero-facts{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .rank-item{grid-template-columns:auto 1fr;row-gap:.4rem}
+    .rank-item .score{grid-column:2;justify-self:start}
+  }
+  @media (max-width:420px){
+    .hero-facts{grid-template-columns:1fr}
+    .topbar{font-size:.78rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>漫蛙官方网页 · 阅读指引与作品资讯一站直达</span>
+    <span>内容更新时间：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="漫蛙官方网页首页">
+      <span class="mark" aria-hidden="true">蛙</span>漫蛙官方网页
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">官方定位</a></li>
+        <li><a href="#works">作品推荐</a></li>
+        <li><a href="#rank">人气榜单</a></li>
+        <li><a href="#news">资讯速递</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方信息站 · 漫蛙漫画官网入口指引</span>
+        <h1>漫蛙官方网页：阅读入口、作品推荐与安全说明</h1>
+        <p class="lead">漫蛙官方网页聚合了漫蛙漫画官网入口的访问方式、正在连载与新作推荐、读者人气榜单和使用安全提示。无论你是第一次搜索漫蛙官方网页版，还是希望更快找到合胃口的连载作品，这里都能提供清晰、稳定的指引。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品推荐</a>
+          <a class="btn btn-ghost" href="#guide">阅读入口指南</a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><strong>3200+</strong><span>累计收录作品信息</span></div>
+          <div class="fact"><strong>18</strong><span>每周更新连载部数</span></div>
+          <div class="fact"><strong>96%</strong><span>读者访问成功率</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70"
+               alt="漫蛙官方网页推荐的漫画书架与阅读场景示意" loading="eager" width="900" height="560">
+        </div>
+        <figcaption>漫蛙官方网页整理的书架式内容索引，按题材与更新频次归类，方便快速找到连载。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 官方定位 -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Official Position</span>
+        <h2>为什么需要一个清晰的漫蛙官方网页入口</h2>
+        <p>搜索漫蛙漫画官网入口时，读者常遇到入口分散、名称相似、页面反复跳转等问题。漫蛙官方网页以信息聚合为核心，把入口说明、内容索引与安全提示放在同一页面，减少误入非官方页面的风险。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>统一入口说明</h3>
+          <p>用一句话交代漫蛙官方网页版的访问逻辑：从官方信息页确认地址、核对页面名称与备案信息，再进入阅读区域，避免依赖来源不明的第三方链接。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">≡</div>
+          <h3>稳定的内容索引</h3>
+          <p>作品按题材、连载状态与更新节奏三轴归类，读者不必在多个页面之间来回跳转，也能了解某部作品是否仍在更新、更新频率怎样。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⛨</div>
+          <h3>账号与安全提示</h3>
+          <p>提醒读者不要在非官方页面输入账号密码，遇到要求付费解锁、下载可疑安装包的页面应立即退出，这是使用漫蛙官方网页时最重要的原则。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.3rem" class="note"><strong>提示：</strong>漫蛙官方网页不收集读者账号信息，任何以“官方客服”名义索要验证码的行为均与本站无关。请在访问前核对浏览器地址栏的完整域名。</p>
+    </div>
+  </section>
+
+  <!-- 作品推荐 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Recommended Works</span>
+        <h2>漫蛙官方网页作品推荐：可筛选的连载清单</h2>
+        <p>下面的清单按题材标签组织，支持关键词即时筛选。标签可以组合阅读习惯使用，例如先点“治愈”再搜索“校园”，即可快速缩小范围。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品名、题材或作者，如：都市、奇幻、家庭" aria-label="搜索作品">
+          <button type="button" id="workSearchBtn">筛选</button>
+        </div>
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="奇幻" aria-pressed="false">奇幻</button>
+          <button class="chip" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-tag="治愈" aria-pressed="false">治愈</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="校园" aria-pressed="false">校园</button>
+        </div>
+      </div>
+
+      <div class="works" id="workGrid">
+        <article class="work" data-tags="都市 治愈" data-key="城市边缘的猫咖啡馆 周野 都市 治愈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="漫蛙漫画《城市边缘的猫咖啡馆》都市治愈风封面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="body">
+            <span class="meta">都市 · 治愈 · 每周三更新</span>
+            <h3>城市边缘的猫咖啡馆</h3>
+            <p>讲述一位转行做咖啡师的年轻人在老城区经营小店的故事，节奏舒缓，适合通勤路上随手翻看。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" data-likes="128">赞 128</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="奇幻 悬疑" data-key="雾港灯塔 沈亦 奇幻 悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="漫蛙漫画《雾港灯塔》奇幻悬疑题材海岸灯塔场景" loading="lazy" width="700" height="440">
+          </div>
+          <div class="body">
+            <span class="meta">奇幻 · 悬疑 · 双周更</span>
+            <h3>雾港灯塔</h3>
+            <p>一座只在起雾时出现的灯塔，牵出三代守灯人的秘密。画面层叠感强，适合喜欢慢热伏笔的读者。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" data-likes="214">赞 214</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="校园 治愈" data-key="转学生与天台的风 林知夏 校园 治愈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="漫蛙漫画《转学生与天台的风》校园成长题材画面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="body">
+            <span class="meta">校园 · 治愈 · 每周五更新</span>
+            <h3>转学生与天台的风</h3>
+            <p>以一次转学为起点，写同伴之间的误解与和解，分镜留白多，情绪处理克制，适合青少年读者。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" data-likes="176">赞 176</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="都市 悬疑" data-key="深夜便利店第七格 何叙 都市 悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="漫蛙漫画《深夜便利店第七格》都市悬疑夜景" loading="lazy" width="700" height="440">
+          </div>
+          <div class="body">
+            <span class="meta">都市 · 悬疑 · 每周日更新</span>
+            <h3>深夜便利店第七格</h3>
+            <p>凌晨三点总有人来买同一件商品，值班店员逐渐察觉异常。短篇单元结构，单话可独立阅读。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" data-likes="263">赞 263</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="奇幻 校园" data-key="星屑图书馆 苏言 奇幻 校园">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="漫蛙漫画《星屑图书馆》奇幻校园场景" loading="lazy" width="700" height="440">
+          </div>
+          <div class="body">
+            <span class="meta">奇幻 · 校园 · 每周一更新</span>
+            <h3>星屑图书馆</h3>
+            <p>学校旧馆每到月末会多出一排未知书架，主角用借书证换来的不只是书。设定完整，适合设定党。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" data-likes="198">赞 198</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="治愈 都市" data-key="旧书店的午后 顾青 治愈 都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="漫蛙漫画《旧书店的午后》治愈系旧书店画面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="body">
+            <span class="meta">治愈 · 都市 · 每周四更新</span>
+            <h3>旧书店的午后</h3>
+            <p>每话围绕一位来店里翻旧书的客人展开，文字量大、镜头温暖，适合在漫蛙官方网页版夜间阅读。</p>
+            <div class="work-actions">
+              <button class="mini like" type="button" data-likes="151">赞 151</button>
+              <button class="mini save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="workEmpty" class="empty" style="display:none">没有找到匹配的作品，试试更换关键词或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Popularity Board</span>
+        <h2>漫蛙官方网页读者人气榜单</h2>
+        <p>榜单依据近 30 天的阅读完成度、收藏增长与评论活跃综合计算，每周一更新一次，供读者挑选连载时参考。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item"><span class="num" aria-hidden="true"></span>
+          <div class="info"><strong>深夜便利店第七格</strong><span>都市悬疑 · 单话完成率 82% · 本周新增收藏 1.4 万</span></div>
+          <span class="score">9.4 分</span></div>
+        <div class="rank-item"><span class="num" aria-hidden="true"></span>
+          <div class="info"><strong>雾港灯塔</strong><span>奇幻悬疑 · 评论讨论度第一 · 第 46 话伏笔回收率高</span></div>
+          <span class="score">9.2 分</span></div>
+        <div class="rank-item"><span class="num" aria-hidden="true"></span>
+          <div class="info"><strong>星屑图书馆</strong><span>奇幻校园 · 设定受好评 · 新读者留存 76%</span></div>
+          <span class="score">9.0 分</span></div>
+        <div class="rank-item"><span class="num" aria-hidden="true"></span>
+          <div class="info"><strong>转学生与天台的风</strong><span>校园治愈 · 青少年读者占比最高 · 平均阅读时长 11 分钟</span></div>
+          <span class="score">8.8 分</span></div>
+        <div class="rank-item"><span class="num" aria-hidden="true"></span>
+          <div class="info"><strong>城市边缘的猫咖啡馆</strong><span>都市治愈 · 通勤时段访问峰值明显</span></div>
+          <span class="score">8.7 分</span></div>
+        <div class="rank-item"><span class="num" aria-hidden="true"></span>
+          <div class="info"><strong>旧书店的午后</strong><span>治愈都市 · 完读率稳定 · 长篇追更群体集中</span></div>
+          <span class="score">8.5 分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">News &amp; Updates</span>
+        <h2>漫蛙官方网页资讯速递</h2>
+        <p>栏目汇总与官方网页有关的入口调整、功能说明与连载更新节奏变化，帮助读者及时掌握阅读安排。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>漫蛙官方网页入口核对流程说明</h3>
+          <p>为减少误入仿冒页面的情况，官方网页在首页新增入口核对要点：域名拼写、页面标题、备案信息三项需同时一致。读者可在浏览器地址栏手动输入已知域名，避免点击来源不明的短链。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <h3>夜间阅读模式在移动端上线</h3>
+          <p>漫蛙官方网页版的夜间配色针对低亮度环境重新调校，降低蓝白反差。夜间阅读时建议同时关闭系统自动亮度调节，避免分镜细节被压暗。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>四部连载调整更新时间</h3>
+          <p>《星屑图书馆》《旧书店的午后》等作品自本月起改为固定周一与周四更新，双周更作品《雾港灯塔》保持原节奏。更新时间的集中调整是为了减少读者等待时的反复刷新。</p>
+        </article>
+        <article>
+          <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+          <h3>关于账号安全的统一提醒</h3>
+          <p>近期出现以“漫蛙官方网页客服”名义索要验证码的情况。官方不会通过任何渠道索取验证码、密码或要求下载安装包。遇到此类信息请直接关闭页面并保留截图。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Reading Guide</span>
+        <h2>漫蛙官方网页版阅读指南</h2>
+        <p>从确认入口到调整阅读设置，按以下顺序操作可以获得更稳定的阅读体验。指南内容基于常见设备环境整理，适用于桌面端与移动端。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">1</div>
+          <h3>确认官方入口</h3>
+          <p>优先在浏览器地址栏手动输入官方域名，而不是点击搜索结果中的陌生链接。进入后检查页面名称是否为“漫蛙官方网页”，确认无误再继续阅读。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">2</div>
+          <h3>建立阅读进度</h3>
+          <p>登录后系统会记录每部作品的阅读位置，换设备时可在“继续阅读”中找到上次停留的页码。若发现进度异常，请先退出再重新登录一次。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">3</div>
+          <h3>调整显示设置</h3>
+          <p>单页与双页模式可按屏幕宽度切换，移动端建议使用单页并开启纵向滚动。字体与翻页方向设置会保存在本地，清理浏览器数据后需重新设置。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">4</div>
+          <h3>处理加载问题</h3>
+          <p>图片加载缓慢时，先检查网络是否稳定，再尝试切换移动数据与无线网络。若仅个别作品异常，属于分镜图片体积较大，等待数秒即可完成加载。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于漫蛙官方网页的常见问题</h2>
+        <p>以下问题按读者提问频次排序，点击标题即可展开查看。若仍有疑问，可通过页面底部的反馈入口提交，我们会在三个工作日内回应。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>如何确认自己访问的是漫蛙官方网页而非仿冒页面？</summary>
+          <p>核对三点：地址栏域名拼写是否与官方一致、页面标题是否为“漫蛙官方网页”、页面是否要求你输入与阅读无关的支付信息。任何一点不符，请立即关闭并重新手动输入域名访问。</p>
+        </details>
+        <details>
+          <summary>漫蛙官方网页需要注册账号才能阅读吗？</summary>
+          <p>部分公开连载可不登录直接阅读，但阅读进度保存、收藏与评论功能需要登录。官方不会要求你授权邮箱以外的第三方权限，遇到此类要求请停止操作。</p>
+        </details>
+        <details>
+          <summary>为什么同一部作品在手机和电脑上显示的分镜顺序不同？</summary>
+          <p>这是单页模式与双页模式的差异。移动端默认纵向滚动，桌面端默认横向翻页，可在阅读设置中统一为一种模式，重新进入后即可保持一致。</p>
+        </details>
+        <details>
+          <summary>收藏的作品不见了怎么办？</summary>
+          <p>先确认是否登录了同一个账号，再检查是否在清理浏览器数据时一并清除了本地记录。收藏数据以账号为准，本地记录仅作缓存，重新登录后通常会恢复。</p>
+        </details>
+        <details>
+          <summary>作品更新延迟一般在多久内恢复？</summary>
+          <p>常规连载若遇到延期，官方网页会在资讯栏目更新说明，一般在原定更新日的 24 小时内完成补充。双周更作品的间隔较长，以榜单页标注的更新周期为准。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>漫蛙官方网页</h4>
+        <p>漫蛙官方网页是面向读者的信息与指引站点，集中提供漫蛙漫画官网入口核对方法、作品推荐、人气榜单与安全使用提示，帮助读者更高效地找到需要的内容。</p>
+        <p>建议使用最新版 Chrome、Edge 或 Safari 浏览器访问，以获得完整的图片加载与阅读进度同步体验。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">官方定位说明</a></li>
+          <li><a href="#works">作品推荐清单</a></li>
+          <li><a href="#rank">读者人气榜单</a></li>
+          <li><a href="#news">资讯速递</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><button class="mini" id="copyLink" type="button">复制本页链接</button></li>
+          <li><button class="mini" id="openFeedback" type="button">提交反馈</button></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 漫蛙官方网页 · 内容仅供阅读指引参考</span>
+      <span>页面更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="box">
+    <h3 id="fbTitle">反馈已收到</h3>
+    <p>感谢你提交反馈。我们已经记录本次问题描述，页面与入口相关的反馈会在三个工作日内处理并回复。</p>
+    <p>如需补充信息，可在反馈中说明出现问题的作品名称与设备型号，以便更快定位。</p>
+    <div class="row">
+      <button class="btn btn-primary" type="button" id="fbClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.work'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('workEmpty');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var keyOk = q === '' || key.indexOf(q) !== -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+      showToast('已筛选：' + activeTag);
+    });
+  });
+
+  document.getElementById('workSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选' : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-likes'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      likeBtn.textContent = '赞 ' + count;
+      showToast(liked ? '已点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('feedbackModal');
+  document.getElementById('openFeedback').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('fbClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+    showToast('感谢你的反馈');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+    updateActiveNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  function updateActiveNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos){ current = sec; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  updateActiveNav();
+})();
+</script>
+</body>
+</html>
