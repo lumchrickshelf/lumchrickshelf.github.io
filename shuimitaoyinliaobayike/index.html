@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水密桃饮料_鲜榨水蜜桃果茶_低糖桃汁饮品</title>
+<meta name="description" content="桃野水密桃饮料品牌官网：甄选当季水蜜桃鲜榨制汁，主推低糖水蜜桃果茶、气泡桃汁与冷榨桃饮，讲解水蜜桃饮料风味工艺、选购饮用建议与品牌门店信息。">
+<meta name="keywords" content="水密桃饮料,水蜜桃果茶,低糖桃汁饮品,鲜榨水蜜桃饮料,桃汁气泡饮">
+<meta name="author" content="桃野水密桃饮料">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="水密桃饮料_鲜榨水蜜桃果茶_低糖桃汁饮品">
+<meta property="og:description" content="甄选当季水蜜桃鲜榨制汁，低糖配方与冷榨工艺，带来清爽自然的水密桃饮料风味。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.taoye-peach.example/">
+<style>
+:root{
+  --peach-900:#7a2b3a;
+  --peach-700:#b8455e;
+  --peach-500:#e2728c;
+  --peach-300:#f6b8c6;
+  --peach-100:#fde8ee;
+  --leaf-700:#2f6b57;
+  --leaf-500:#4f9b7a;
+  --leaf-100:#e6f3ed;
+  --ink-900:#22222b;
+  --ink-700:#4a4a58;
+  --ink-500:#7b7b8c;
+  --line:#e8e2e6;
+  --bg:#fffafb;
+  --card:#ffffff;
+  --shadow:0 8px 26px rgba(122,43,58,.10);
+  --shadow-lg:0 18px 46px rgba(122,43,58,.16);
+  --radius:18px;
+  --wrap:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink-900);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--peach-700);text-decoration:none;transition:color .25s ease;}
+a:hover,a:focus{color:var(--peach-900);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--peach-500);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--peach-300);color:var(--peach-900);}
+.wrap{width:min(100% - 2.5rem,var(--wrap));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--peach-700);color:#fff;padding:.7rem 1.1rem;z-index:999;border-radius:0 0 10px 0;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--peach-900);text-decoration:none;}
+.logo-dot{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffd7e1,#e2728c 62%,#b8455e);box-shadow:0 4px 12px rgba(184,69,94,.35);position:relative;flex:0 0 auto;}
+.logo-dot::after{content:"";position:absolute;width:12px;height:7px;background:var(--leaf-500);border-radius:50% 50% 50% 50%/70% 70% 30% 30%;top:-4px;left:14px;transform:rotate(-22deg);}
+.logo-text small{display:block;font-size:.62rem;font-weight:600;letter-spacing:.22em;color:var(--ink-500);}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-links a{display:block;padding:.5rem .8rem;border-radius:999px;font-size:.94rem;font-weight:600;color:var(--ink-700);text-decoration:none;}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--peach-100);color:var(--peach-900);text-decoration:none;}
+.nav-links a.active{background:var(--peach-700);color:#fff;}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;width:46px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;}
+.burger span{display:block;width:20px;height:2px;background:var(--peach-900);border-radius:2px;transition:transform .28s ease,opacity .2s ease;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:4.5rem 0 4rem;background:linear-gradient(160deg,#fff4f7 0%,#fdeef2 42%,#eef7f2 100%);}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;}
+.badge{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--peach-300);color:var(--peach-900);padding:.35rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.06em;}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--leaf-500);display:block;}
+h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.25;margin:1.1rem 0 .9rem;color:var(--peach-900);letter-spacing:.5px;}
+h1 em{font-style:normal;color:var(--leaf-700);}
+.lead{font-size:1.06rem;color:var(--ink-700);margin:0 0 1.8rem;max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.82rem 1.7rem;font-weight:700;font-size:.98rem;border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .25s ease,background .25s ease,color .25s ease;font-family:inherit;}
+.btn-primary{background:linear-gradient(135deg,var(--peach-700),var(--peach-500));color:#fff;box-shadow:0 10px 24px rgba(184,69,94,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(184,69,94,.42);color:#fff;text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--peach-900);border-color:var(--peach-300);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--peach-100);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;list-style:none;padding:0;}
+.hero-stats li{min-width:6.5rem;}
+.hero-stats strong{display:block;font-size:1.55rem;color:var(--peach-900);line-height:1.3;}
+.hero-stats span{font-size:.82rem;color:var(--ink-500);letter-spacing:.04em;}
+.hero-visual{position:relative;}
+.hero-visual .frame{border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff;}
+.hero-visual .frame img{aspect-ratio:4/5;object-fit:cover;width:100%;}
+.float-card{position:absolute;bottom:-1.4rem;left:-1.2rem;background:#fff;border-radius:16px;padding:.9rem 1.15rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.8rem;border:1px solid var(--peach-100);}
+.float-card .ring{width:44px;height:44px;border-radius:50%;background:conic-gradient(var(--peach-500) 0 78%,var(--peach-100) 78% 100%);display:grid;place-items:center;font-size:.62rem;font-weight:800;color:var(--peach-900);}
+.float-card p{margin:0;font-size:.82rem;color:var(--ink-700);line-height:1.5;}
+.float-card strong{color:var(--peach-900);}
+
+/* generic section */
+section{padding:4.2rem 0;}
+.sec-head{max-width:46rem;margin-bottom:2.4rem;}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.2em;color:var(--leaf-700);text-transform:uppercase;margin:0 0 .5rem;}
+h2{font-size:clamp(1.5rem,2.8vw,2.15rem);line-height:1.35;margin:0 0 .8rem;color:var(--peach-900);}
+h3{font-size:1.16rem;margin:0 0 .5rem;color:var(--peach-900);line-height:1.5;}
+.sec-head p{margin:0;color:var(--ink-700);}
+.alt{background:linear-gradient(180deg,#ffffff 0%,#fdf5f8 100%);}
+.alt-green{background:linear-gradient(180deg,var(--leaf-100) 0%,#f6fbf8 100%);}
+
+/* cards grid */
+.grid{display:grid;gap:1.5rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--peach-300);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.tag{position:absolute;top:.85rem;left:.85rem;background:rgba(255,255,255,.94);color:var(--peach-900);font-size:.75rem;font-weight:800;padding:.28rem .75rem;border-radius:999px;letter-spacing:.04em;}
+.card-body{padding:1.25rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body p{margin:0;color:var(--ink-700);font-size:.94rem;}
+.meta{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.8rem;color:var(--ink-500);align-items:center;}
+.card-actions{display:flex;gap:.7rem;align-items:center;margin-top:auto;padding-top:.85rem;border-top:1px dashed var(--line);flex-wrap:wrap;}
+.chip-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.82rem;font-weight:600;color:var(--ink-700);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .2s ease;font-family:inherit;}
+.chip-btn:hover{border-color:var(--peach-300);background:var(--peach-100);color:var(--peach-900);}
+.chip-btn.liked{background:var(--peach-700);border-color:var(--peach-700);color:#fff;}
+.chip-btn.saved{background:var(--leaf-700);border-color:var(--leaf-700);color:#fff;}
+.chip-btn[aria-pressed="true"]{box-shadow:0 3px 10px rgba(184,69,94,.22);}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;}
+.filter-bar input[type="search"]{flex:1 1 15rem;min-width:12rem;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.94rem;font-family:inherit;color:var(--ink-900);}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--peach-500);box-shadow:0 0 0 3px var(--peach-100);}
+.filter-chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1.05rem;font-size:.88rem;font-weight:600;color:var(--ink-700);cursor:pointer;transition:all .2s ease;font-family:inherit;}
+.filter-chip:hover{background:var(--peach-100);color:var(--peach-900);}
+.filter-chip.active{background:var(--peach-700);border-color:var(--peach-700);color:#fff;}
+.filter-result{font-size:.88rem;color:var(--ink-500);margin:0 0 1.2rem;}
+.empty-tip{display:none;text-align:center;color:var(--ink-500);padding:2.4rem 0;}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;list-style:none;padding:0;margin:0;}
+.process li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;position:relative;transition:box-shadow .28s ease,transform .28s ease;}
+.process li:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.process li::before{counter-increment:step;content:"0" counter(step);display:inline-block;font-size:.82rem;font-weight:900;letter-spacing:.1em;color:var(--peach-500);margin-bottom:.5rem;}
+.process li p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-700);}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split ul{margin:1.1rem 0 0;padding-left:1.1rem;color:var(--ink-700);}
+.split li{margin-bottom:.5rem;}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.85rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--peach-900);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;}
+.faq-q:hover{background:var(--peach-100);}
+.faq-q .sign{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--peach-100);color:var(--peach-700);display:grid;place-items:center;font-weight:900;transition:transform .25s ease,background .25s ease;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--peach-700);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.15rem;color:var(--ink-700);font-size:.94rem;}
+
+/* info list */
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .25s ease,box-shadow .25s ease;}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.info-card .k{display:block;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--leaf-700);margin-bottom:.35rem;}
+.info-card p{margin:0;font-size:.92rem;color:var(--ink-700);}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:var(--ink-900);color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;z-index:300;box-shadow:0 12px 30px rgba(34,34,43,.35);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#toTop{position:fixed;right:1.4rem;bottom:1.6rem;width:48px;height:48px;border-radius:50%;border:1px solid var(--peach-300);background:#fff;color:var(--peach-900);font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s ease;z-index:200;}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--peach-700);color:#fff;border-color:var(--peach-700);}
+
+/* footer */
+footer{background:linear-gradient(160deg,#2e2430 0%,#402b36 100%);color:#e9dfe3;padding:3.4rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;letter-spacing:.06em;}
+footer p{color:#c9b9c0;font-size:.9rem;margin:0 0 .6rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.45rem;}
+footer a{color:#dcc7cf;font-size:.9rem;}
+footer a:hover,footer a:focus-visible{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#a8939c;}
+
+/* article prose */
+.prose{max-width:58rem;}
+.prose p{color:var(--ink-700);margin:0 0 1rem;}
+.prose h3{margin-top:1.8rem;}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .process{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{gap:2rem;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  .nav-links{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.25rem 1rem;gap:.15rem;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:max-height .32s ease,opacity .28s ease,visibility .28s ease;}
+  .nav-links.open{max-height:520px;opacity:1;visibility:visible;box-shadow:0 18px 30px rgba(122,43,58,.12);}
+  .nav-links a{padding:.75rem .8rem;}
+  .hero{padding:2.6rem 0 3rem;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .hero-visual .frame img{aspect-ratio:16/11;}
+  .float-card{left:.6rem;bottom:-1rem;}
+  .grid-3,.grid-2,.info-grid{grid-template-columns:1fr;}
+  section{padding:3rem 0;}
+  .split{grid-template-columns:1fr;gap:1.8rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .grid-4,.process{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats strong{font-size:1.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="桃野水密桃饮料 首页">
+      <span class="logo-dot" aria-hidden="true"></span>
+      <span class="logo-text">水密桃饮料<small>TAOYE PEACH DRINK</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#flavors">产品矩阵</a></li>
+        <li><a href="#craft">工艺解构</a></li>
+        <li><a href="#guide">饮用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与门店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>当季鲜桃直榨 · 低糖配方</span>
+        <h1 id="heroTitle">水密桃饮料，把一颗<em>当季鲜桃</em>的清爽装进杯子里</h1>
+        <p class="lead">桃野水密桃饮料坚持鲜果鲜榨与低温锁香，果肉细密、香气柔和、甜度克制。我们围绕水蜜桃果茶、气泡桃汁、冷榨桃饮与家庭装桃汁四条产品线，把水密桃饮料从果园到冷柜的每一道工序讲清楚，让你买得明白、喝得舒服。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flavors">浏览产品矩阵</a>
+          <a class="btn btn-ghost" href="#guide">查看饮用指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>4.2 小时</strong><span>采后冷链直达工厂</span></li>
+          <li><strong>≤ 55 g/L</strong><span>全线控糖标注</span></li>
+          <li><strong>0 香精</strong><span>不添加食用香精</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=900&q=80" alt="枝头成熟的水蜜桃，是水密桃饮料鲜榨制汁的原料来源" loading="eager">
+        </div>
+        <div class="float-card">
+          <span class="ring" aria-hidden="true">78%</span>
+          <p><strong>原果汁含量</strong><br>冷榨桃汁系列实测值</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flavors" class="alt" aria-labelledby="flavorsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">产品矩阵</p>
+        <h2 id="flavorsTitle">四款水密桃饮料，覆盖佐餐、办公与家庭日常</h2>
+        <p>不同场景对水蜜桃饮料的甜度、气泡感与果肉感要求并不相同。以下产品线按口感由清透到绵密排列，可先用标签筛选或输入关键词，快速找到适合自己的一款。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="水密桃饮料产品筛选">
+        <input type="search" id="searchInput" placeholder="搜索：气泡、低糖、家庭装、果肉、冷榨……" aria-label="搜索水密桃饮料产品">
+        <button class="filter-chip active" data-filter="all" type="button">全部</button>
+        <button class="filter-chip" data-filter="低糖" type="button">低糖</button>
+        <button class="filter-chip" data-filter="气泡" type="button">气泡</button>
+        <button class="filter-chip" data-filter="果肉" type="button">果肉感</button>
+        <button class="filter-chip" data-filter="家庭装" type="button">家庭装</button>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite">共展示 4 款水密桃饮料产品。</p>
+
+      <div class="grid grid-4" id="productGrid">
+        <article class="card" data-tags="低糖 果肉">
+          <div class="card-media">
+            <span class="tag">招牌款</span>
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80" alt="水蜜桃果茶饮品，带有细密桃肉颗粒的水密桃饮料" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>水蜜桃果茶（轻糖）</h3>
+            <p>以乌龙冷萃打底，加入冷榨桃汁与细切桃肉，入口先闻桃香，再走茶感。甜度控制在微甜档，佐餐不腻。</p>
+            <div class="meta"><span>500ml</span><span>原果汁 40%</span><span>糖 ≤ 5%</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">128</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="低糖 气泡">
+          <div class="card-media">
+            <span class="tag">夏日推荐</span>
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80" alt="带气泡的桃汁饮品，冰镇后的水蜜桃气泡水密桃饮料" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>桃汁气泡饮</h3>
+            <p>零糖基底的细微气泡，把桃汁的香气向上托起。冰镇到 4℃ 时口感最跳，适合搭配烤肉、炸物与夏日午后。</p>
+            <div class="meta"><span>330ml</span><span>原果汁 30%</span><span>零糖基底</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">96</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="冷榨 果肉">
+          <div class="card-media">
+            <span class="tag">浓醇款</span>
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80" alt="冷榨水蜜桃果汁与新鲜桃肉，浓稠质感的水密桃饮料" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>冷榨桃饮</h3>
+            <p>低温压榨保留桃肉纤维，色泽偏浅粉，静置后会有自然分层，摇匀后风味最完整。适合作为早餐饮品。</p>
+            <div class="meta"><span>300ml</span><span>原果汁 78%</span><span>冷藏鲜存</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">152</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭装 低糖">
+          <div class="card-media">
+            <span class="tag">家庭必备</span>
+            <img src="https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?auto=format&fit=crop&w=700&q=80" alt="大瓶装家庭装水蜜桃饮料，适合全家分享的桃汁" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>家庭装桃汁 1.5L</h3>
+            <p>常温锁鲜大瓶装，适合家庭餐桌与小型聚会。瓶口设计便于倾倒，开盖后建议冷藏并在三日内饮尽。</p>
+            <div class="meta"><span>1500ml</span><span>原果汁 45%</span><span>常温可存</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">73</span></button>
+              <button class="chip-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的水密桃饮料，试试“低糖”“气泡”或其他关键词。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">工艺解构</p>
+        <h2 id="craftTitle">从果园到冷柜：水密桃饮料的四道关键工序</h2>
+        <p>水蜜桃本身水分高、结构松软，采后极易软化。水密桃饮料能否保留鲜果香气，取决于采后时效、压榨温度、杀菌曲线与灌装环境的配合，而不是靠香精补味。</p>
+      </div>
+      <ol class="process">
+        <li>
+          <h3>限时采摘</h3>
+          <p>水蜜桃在八成熟时采摘，果皮还带一层薄绒，硬度和糖酸比处在合适区间。采摘后四小时内完成预冷，避免香气物质在常温下快速挥发。</p>
+        </li>
+        <li>
+          <h3>低温冷榨</h3>
+          <p>采用皮带式冷榨，全程控温在 6℃ 以内。相比高温压榨，冷榨得到的桃汁氧化褐变更慢，果肉纤维完整，水蜜桃饮料的桃香层次更接近鲜果。</p>
+        </li>
+        <li>
+          <h3>控温杀菌</h3>
+          <p>短时高温杀菌配合快速冷却，尽量减少热敏性香气成分损失。冷藏线与常温线使用不同杀菌曲线，常温款在保证安全性的同时控制甜度稳定。</p>
+        </li>
+        <li>
+          <h3>洁净灌装与冷链</h3>
+          <p>灌装间维持正压洁净环境，减少二次污染。冷藏款全程冷链配送，门店冷柜温度每日记录，确保消费者拿到手的每一瓶水密桃饮料都在风味窗口内。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="alt-green" aria-labelledby="awardTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">品质证据</p>
+        <h2 id="awardTitle">让水密桃饮料的品质看得见、查得到</h2>
+        <p>我们在每批水蜜桃原料与灌装成品上保留检测记录，涵盖糖度、酸度、菌落总数与香气物质含量等指标。以下为部分公开信息，方便消费者与渠道伙伴核查。</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <span class="k">原料溯源</span>
+          <h3>产地直采批次编号</h3>
+          <p>每批供应商均标注园区、采摘日期与预冷时间。瓶身背标印有批次码，可对应到当批水蜜桃的成熟度报告，避免混用不同批次原料影响桃汁风味稳定。</p>
+        </div>
+        <div class="info-card">
+          <span class="k">营养标注</span>
+          <h3>糖度与热量公开</h3>
+          <p>全线产品在官网上公示每 100 毫升的糖分与能量数据。低糖系列控制在 55 克每升以内，气泡系列使用零糖基底，方便控制日常摄入。</p>
+        </div>
+        <div class="info-card">
+          <span class="k">感官评测</span>
+          <h3>每季盲测小组成绩</h3>
+          <p>由内部品控与外部消费者组成盲测小组，对香气强度、甜感、酸感与回甘四项打分。近三个季度的平均分稳定在八点六分以上。</p>
+        </div>
+        <div class="info-card">
+          <span class="k">包装环保</span>
+          <h3>轻量化瓶体设计</h3>
+          <p>常温家庭装采用轻量化瓶身，配合可回收标签。冷藏系列使用可回收材质，减少门店冷链环节的包装损耗，让水密桃饮料在好喝之外更少负担。</p>
+        </div>
+        <div class="info-card">
+          <span class="k">配方原则</span>
+          <h3>不添加食用香精</h3>
+          <p>水蜜桃饮料的香气全部来自鲜果与冷萃茶汤。若香气不足，我们优先调整原料成熟度与批次配比，而不是增加香精掩盖，这一点写进供应商合同。</p>
+        </div>
+        <div class="info-card">
+          <span class="k">渠道服务</span>
+          <h3>门店冷柜巡检</h3>
+          <p>区域服务团队按周巡检合作门店冷柜温度与陈列日期，及时下架临期产品，并为门店提供水密桃饮料的推荐搭配话术与试饮活动物料。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow">饮用指南</p>
+          <h2 id="guideTitle">怎么喝、怎么存、怎么配：水密桃饮料的日常用法</h2>
+          <p>水蜜桃饮料的风味对温度相当敏感。冷榨桃饮在 4℃ 到 8℃ 之间香气最集中，气泡饮建议冰镇到 4℃ 左右饮用，家庭装桃汁则可以按 1:1 与苏打水调配，做成低负担的餐桌饮品。</p>
+          <ul>
+            <li><strong>佐餐场景：</strong>果茶款适合搭配清蒸家禽、凉拌菜与日式便当，茶感能化解油脂。</li>
+            <li><strong>办公场景：</strong>冷榨桃饮搭配轻食沙拉或全麦面包，饱腹感更稳，甜度不扰人。</li>
+            <li><strong>聚会场景：</strong>家庭装桃汁加冰块与薄荷叶，倒入大玻璃壶，适合朋友聚餐分享。</li>
+            <li><strong>运动之后：</strong>气泡桃汁补水同时带来清爽刺激，建议小口慢饮。</li>
+            <li><strong>保存提示：</strong>冷藏款全程 0℃ 至 6℃ 保存；开盖后密封冷藏，尽量在三日内饮完。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80" alt="冰镇水蜜桃饮料与新鲜桃块，展示水密桃饮料的夏日饮用方式" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">品牌故事</p>
+        <h2 id="storyTitle">桃野为什么只做水密桃饮料这一件事</h2>
+      </div>
+      <div class="prose">
+        <p>桃野团队最初是一批在果园里长大的年轻人。我们见过水蜜桃在采摘后短短两天内失去光泽，也见过不少水蜜桃饮料用香精和糖浆还原一个“像桃子”的味道。于是我们决定只做一件事：把水蜜桃本身的风味尽可能完整地保留下来，让它以水密桃饮料的方式进入日常。</p>
+        <p>从第一版冷榨桃饮上市至今，配方调整了十一次。前几次调整几乎都在做减法——减糖、减香精、减不必要的酸度。我们发现，只要原料足够新鲜、冷链足够稳定，水蜜桃本身就有足够的表现力。桃汁的颜色应该是浅粉而不是艳红，香气应该是柔和带花香的甜，而不是直冲鼻腔的浓甜。</p>
+        <p>今天的桃野，产品线依旧克制。我们不做果汁糖浆，不做浓缩调配饮品，只围绕水密桃饮料展开。水蜜桃果茶负责日常佐餐，桃汁气泡饮负责夏日清凉，冷榨桃饮负责早餐营养，家庭装则负责餐桌分享。名字朴实，但每一款都对应着具体的生活场景。</p>
+        <p>我们还想让购买变得透明：糖度公开、批次可查、工艺可讲述。消费者不必成为食品工程师，也能判断一瓶水密桃饮料是否值得放进冰箱。这也是桃野官网存在的意义——除了介绍产品，更希望把一杯好桃汁背后的判断标准讲清楚。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">常见问答</p>
+        <h2 id="faqTitle">关于水密桃饮料的高频问题</h2>
+        <p>我们把消费者在门店与客服渠道问到最多的问题整理如下，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">水密桃饮料和普通桃味饮料有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>差别主要在原料与工艺。桃味饮料常用食用香精调配风味，果肉与果汁含量偏低；而水密桃饮料使用的是实际鲜桃冷榨汁与桃肉，香气来自水果本身。桃野全线不添加食用香精，因此香气更柔和，回味也更自然。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">低糖款到底有多甜，含糖量怎么看？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>低糖系列的总糖控制在每升五十五克以内，属于微甜档，远低于常规果汁饮料。每瓶背标都印有每 100 毫升的糖分与能量数据，购买前可以直接对照。若处于严格控糖期，建议选择气泡桃汁，其基底为零糖。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">冷榨桃饮为什么会出现分层？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这是正常现象。冷榨工艺保留了大量桃肉纤维与果胶，静置后果肉会自然沉底、果汁上浮，说明产品没有经过过度均质处理。饮用前轻轻摇匀即可恢复均匀状态，口感层次也会更完整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">开盖后能放多久，可以冷冻吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>开盖后请密封冷藏，建议三日之内喝完。我们不建议连瓶冷冻，因为结冰膨胀可能导致瓶体变形或涨裂。若需要快速降温，可将未开盖产品短时浸泡冰水。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童和孕期人群可以饮用吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>产品成分以水、桃汁、桃肉与茶汤为主，没有额外添加香精与防腐剂，日常适量饮用没有障碍。但由于含糖量与咖啡因来源不同，孕期人群建议优先选择低糖或无茶基底款，儿童则控制单次饮用量。</p></div>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem;">
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-green" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">联系与门店</p>
+        <h2 id="contactTitle">找到附近可以买到水密桃饮料的门店</h2>
+        <p>桃野水密桃饮料已进入城市便利系统、生鲜超市与部分连锁咖啡馆与轻食店。以下为目前的服务时段与对接方式，渠道合作请优先使用商务邮箱。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="info-card">
+          <span class="k">零售渠道</span>
+          <h3>便利店与商超</h3>
+          <p>便利店系统覆盖主要城市核心商圈，生鲜超市主要陈列冷榨桃饮与家庭装桃汁。若门店缺货，可将门店名称反馈至客服，我们会转交区域团队跟进补货。</p>
+        </div>
+        <div class="info-card">
+          <span class="k">线下体验</span>
+          <h3>水蜜桃饮料品鉴站</h3>
+          <p>每周六下午在合作门店开展小型品鉴活动，提供水蜜桃果茶与桃汁气泡饮的双杯试饮，现场讲解冷榨与控糖工艺，欢迎带上家人一起参加。</p>
+        </div>
+        <div class="info-card">
+          <span class="k">商务合作</span>
+          <h3>渠道与定制咨询</h3>
+          <p>餐饮与办公场景可咨询整箱供货与定制标签服务。商务邮箱：partner@taoye-peach.example，工作日九点至十八点均有专人回复，通常一个工作日内给出方案。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>水密桃饮料</h4>
+        <p>桃野专注以当季鲜桃制作水密桃饮料，坚持冷榨工艺、控糖配方与不添加食用香精，让每一口都保留水蜜桃原本的清爽。</p>
+        <p>本页内容由桃野水密桃饮料品牌团队维护，数据截至 2026 年 12 月。</p>
+      </div>
+      <div>
+        <h4>产品导航</h4>
+        <ul>
+          <li><a href="#flavors">水蜜桃果茶</a></li>
+          <li><a href="#flavors">桃汁气泡饮</a></li>
+          <li><a href="#flavors">冷榨桃饮</a></li>
+          <li><a href="#flavors">家庭装桃汁</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解桃野</h4>
+        <ul>
+          <li><a href="#craft">四道关键工序</a></li>
+          <li><a href="#guide">饮用与保存指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系与门店</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务时段</h4>
+        <p>客服热线：400-000-1127</p>
+        <p>周一至周日 09:00 — 18:00</p>
+        <p>商务邮箱：partner@taoye-peach.example</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 桃野水密桃饮料 · 版权所有</span>
+      <span>水密桃饮料 · 鲜榨水蜜桃果茶 · 低糖桃汁饮品</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.taoye-peach.example/#org",
+      "name":"桃野水密桃饮料",
+      "url":"https://www.taoye-peach.example/",
+      "description":"专注当季鲜桃冷榨制汁的水密桃饮料品牌，提供水蜜桃果茶、气泡桃汁、冷榨桃饮与家庭装桃汁。",
+      "slogan":"把一颗当季鲜桃的清爽装进杯子里",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"400-000-1127",
+        "email":"partner@taoye-peach.example",
+        "contactType":"customer service",
+        "availableLanguage":"zh-CN"
+      }
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.taoye-peach.example/#website",
+      "url":"https://www.taoye-peach.example/",
+      "name":"桃野水密桃饮料",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.taoye-peach.example/#org"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"水密桃饮料和普通桃味饮料有什么区别？","acceptedAnswer":{"@type":"Answer","text":"水密桃饮料使用实际鲜桃冷榨汁与桃肉，香气来自水果本身，不添加食用香精，香气更柔和，回味更自然。"}},
+        {"@type":"Question","name":"低糖款水密桃饮料含糖量怎么看？","acceptedAnswer":{"@type":"Answer","text":"低糖系列总糖控制在每升五十五克以内，瓶身背标印有每100毫升的糖分与能量数据，可对照查看。"}},
+        {"@type":"Question","name":"冷榨桃饮为什么会分层？","acceptedAnswer":{"@type":"Answer","text":"冷榨工艺保留桃肉纤维与果胶，静置后果肉自然沉底、果汁上浮，饮用前摇匀即可。"}},
+        {"@type":"Question","name":"水密桃饮料开盖后能放多久？","acceptedAnswer":{"@type":"Answer","text":"开盖后密封冷藏，建议三日内饮完，不建议连瓶冷冻。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    navLinks.classList.toggle('open', !open);
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], div#top'));
+  var linkMap = {};
+  navLinks.querySelectorAll('a').forEach(function(a){
+    linkMap[a.getAttribute('href')] = a;
+  });
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = '#top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = '#' + sec.id;
+    });
+    Object.keys(linkMap).forEach(function(href){
+      linkMap[href].classList.toggle('active', href === current);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+    updateActive();
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品筛选与搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var resultText = document.getElementById('filterResult');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var kwOk = (kw === '') || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultText.textContent = '共展示 ' + shown + ' 款水密桃饮料产品。';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(countEl.textContent, 10);
+      btn.setAttribute('aria-pressed', String(!liked));
+      btn.classList.toggle('liked', !liked);
+      countEl.textContent = String(liked ? n - 1 : n + 1);
+      showToast(liked ? '已取消点赞' : '感谢点赞，已记录你的偏好');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!saved));
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已从收藏中移除' : '已收藏该款水密桃饮料');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('页面链接已复制');
+      } catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = {title:'水密桃饮料', text:'桃野水密桃饮料：鲜榨水蜜桃果茶与低糖桃汁饮品', url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('分享完成');
+      }).catch(function(){
+        showToast('已取消分享');
+      });
+    } else {
+      showToast('可复制本页链接后分享给朋友');
+    }
+  });
+
+  onScroll();
+})();
+</script>
+</body>
+</html>
